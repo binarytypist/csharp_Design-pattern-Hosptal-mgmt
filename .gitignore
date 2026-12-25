@@ -1,0 +1,21 @@
+# Bin and Obj directories
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.DotSettings.user
+
+# Resharper
+_ReSharper*
+*.DotSettings.user
+
+# Test Results
+TestResults/
