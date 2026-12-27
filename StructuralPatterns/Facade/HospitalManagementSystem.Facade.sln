@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HospitalManagementSystem.Facade", "HospitalManagementSystem.Facade.csproj", "{6E7F25CA-09FD-5227-8A04-0FF5F23DF94D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HospitalManagementSystem.Domain", "..\..\HospitalManagementSystem.Domain\HospitalManagementSystem.Domain.csproj", "{06158039-6253-5CBF-983F-53617845A127}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {6E7F25CA-09FD-5227-8A04-0FF5F23DF94D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {6E7F25CA-09FD-5227-8A04-0FF5F23DF94D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {6E7F25CA-09FD-5227-8A04-0FF5F23DF94D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {6E7F25CA-09FD-5227-8A04-0FF5F23DF94D}.Release|Any CPU.Build.0 = Release|Any CPU
+        {06158039-6253-5CBF-983F-53617845A127}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {06158039-6253-5CBF-983F-53617845A127}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {06158039-6253-5CBF-983F-53617845A127}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {06158039-6253-5CBF-983F-53617845A127}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+EndGlobal

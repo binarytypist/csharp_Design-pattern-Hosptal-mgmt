@@ -1,21 +1,13 @@
-# Bin and Obj directories
+# Build output
 bin/
 obj/
 
-# Visual Studio
+# Visual Studio and Rider
 .vs/
+.idea/
 *.suo
 *.user
-*.userosscache
-*.sln.docstates
-
-# Rider
-.idea/
 *.sln.DotSettings.user
 
-# Resharper
-_ReSharper*
-*.DotSettings.user
-
-# Test Results
+# Test results
 TestResults/
